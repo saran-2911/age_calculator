@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>calculator</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='style.css'>
+</head>
+<body>
+    <!-- The <center> tag is deprecated. You can center this container using CSS. -->
+    <!-- For example, in style.css: .container { margin: 0 auto; text-align: center; } -->
+    <div class="container">
+        <h1>AGE CALCULATOR</h1>
+        <label for="birthdate">ENTER YOUR DATE OF BIRTH:</label>
+        <input type="date" name="birthdate" id="birthdate">
+        <button onclick='calculateage()'>Calculate Age</button>
+        <p id="result"></p>
+    </div>
+
+    <!-- Moved script to the end of the body to ensure the HTML is loaded before the script runs -->
+    <script src='main.js'></script>
+</body>
+</html>
